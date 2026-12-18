@@ -15,7 +15,7 @@
     <img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" alt="License: MIT"/>
   </a>
   <a href="https://github.com/ishandutta2007/Awesome-Observability-Workspace/stargazers">
-    <img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Observability-Workspace?style=flat-square&logo=github&color=gold" alt="GitHub Stars"/>
+    <img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Observability-Workspace?style=flat-square&logo=github&color=gold" alt="GitHub_Stars"/>
   </a>
   <a href="https://github.com/ishandutta2007/Awesome-Observability-Workspace/network/members">
     <img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Observability-Workspace?style=flat-square&logo=github&color=blue" alt="GitHub Forks"/>
@@ -70,9 +70,9 @@ The **observability platform market** is estimated at **$3.5–4.5B ARR (2024)**
 
 ## 🔓 Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending). Star badges link to each repo's stargazers page.*
+*Sorted by GitHub_Stars (descending). Stars_Badges link to each repo's stargazers page.*
 
-| Project | ⭐ Stars | 📄 License | 💡 Description | 🔗 Link |
+| Project | ⭐ GitHub_Stars | 📄 License | 💡 Description | 🔗 Link |
 |---------|---------|------------|----------------|---------|
 | **Grafana** | <a href="https://github.com/grafana/grafana/stargazers"><img src="https://img.shields.io/github/stars/grafana/grafana?style=social&color=white" alt="Grafana stars"/></a> | AGPLv3 | Open-source visualization layer for metrics, logs, traces—connects to Prometheus/Mimir, Loki, Tempo, and 100+ sources. Self-hosted stack assembly. | [github.com/grafana/grafana](https://github.com/grafana/grafana) |
 | **Prometheus** | <a href="https://github.com/prometheus/prometheus/stargazers"><img src="https://img.shields.io/github/stars/prometheus/prometheus?style=social&color=white" alt="Prometheus stars"/></a> | Apache 2.0 | CNCF-graduated metrics collection & alerting toolkit; pairs with Grafana for dashboards and SigNoz/Tempo for unified observability. | [github.com/prometheus/prometheus](https://github.com/prometheus/prometheus) |
@@ -88,7 +88,7 @@ The **observability platform market** is estimated at **$3.5–4.5B ARR (2024)**
 
 ### 🧩 Additional Strong Open-Source Options
 
-| Project | ⭐ Stars | License | Role |
+| Project | ⭐ GitHub_Stars | License | Role |
 |---------|---------|---------|------|
 | **Thanos** | <a href="https://github.com/thanos-io/thanos/stargazers"><img src="https://img.shields.io/github/stars/thanos-io/thanos?style=social&color=white" alt="Thanos stars"/></a> | Apache 2.0 | Global Prometheus query, long-term storage, HA |
 | **Cortex** | <a href="https://github.com/cortexproject/cortex/stargazers"><img src="https://img.shields.io/github/stars/cortexproject/cortex?style=social&color=white" alt="Cortex stars"/></a> | Apache 2.0 | Horizontally scalable, multi-tenant Prometheus |
@@ -106,7 +106,7 @@ The **observability platform market** is estimated at **$3.5–4.5B ARR (2024)**
 
 1. **Fork** the repo.
 2. **Add/edit entries** in `README.md` (follow existing table format).
-3. **Include**: name, link, 1–2 sentence description, category (SaaS / OSS), pricing/free-tier (SaaS), stars (OSS).
+3. **Include**: name, link, 1–2 sentence description, category (SaaS / OSS), pricing/free-tier (SaaS), GitHub_Stars (OSS).
 4. **Submit PR** with a short explanation.
 
 ⭐ **Star the repo** if you find it useful!
