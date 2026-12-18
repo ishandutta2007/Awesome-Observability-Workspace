@@ -1,0 +1,241 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <!-- Gradient for background -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1117"/>
+      <stop offset="50%" style="stop-color:#161b22"/>
+      <stop offset="100%" style="stop-color:#0d1117"/>
+    </linearGradient>
+    
+    <!-- Gradient for title -->
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff"/>
+      <stop offset="50%" style="stop-color:#a371f7"/>
+      <stop offset="100%" style="stop-color:#f78166"/>
+    </linearGradient>
+    
+    <!-- Gradient for subtitle -->
+    <linearGradient id="subtitleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#8b949e"/>
+      <stop offset="100%" style="stop-color:#6e7681"/>
+    </linearGradient>
+    
+    <!-- Animated gradient for flowing line -->
+    <linearGradient id="flowGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0"/>
+      <stop offset="50%" style="stop-color:#58a6ff;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#58a6ff;stop-opacity:0"/>
+    </linearGradient>
+    
+    <!-- Pulse animation for dots -->
+    <radialGradient id="pulseGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#58a6ff;stop-opacity:0"/>
+    </radialGradient>
+    
+    <!-- Grid pattern -->
+    <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(88,166,255,0.05)" stroke-width="1"/>
+    </pattern>
+    
+    <!-- Floating particles animation -->
+    <style>
+      @keyframes floatUp {
+        0% { transform: translateY(0) scale(1); opacity: 0.6; }
+        50% { opacity: 1; }
+        100% { transform: translateY(-320px) scale(0.5); opacity: 0; }
+      }
+      @keyframes pulse {
+        0%, 100% { r: 3; opacity: 0.4; }
+        50% { r: 8; opacity: 0.8; }
+      }
+      @keyframes flowLine {
+        0% { stroke-dashoffset: 1200; opacity: 0; }
+        20% { opacity: 1; }
+        80% { opacity: 1; }
+        100% { stroke-dashoffset: -1200; opacity: 0; }
+      }
+      @keyframes rotateGear {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+      @keyframes blink {
+        0%, 100% { opacity: 0.3; }
+        50% { opacity: 1; }
+      }
+      @keyframes slideIn {
+        0% { transform: translateX(-50px); opacity: 0; }
+        100% { transform: translateX(0); opacity: 1; }
+      }
+      @keyframes fadeInUp {
+        0% { transform: translateY(20px); opacity: 0; }
+        100% { transform: translateY(0); opacity: 1; }
+      }
+    </style>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="300" fill="url(#bgGradient)"/>
+  <rect width="1200" height="300" fill="url(#gridPattern)"/>
+  
+  <!-- Animated flowing line across top -->
+  <path d="M0,30 Q200,10 400,30 Q600,50 800,30 Q1000,10 1200,30" 
+        fill="none" stroke="url(#flowGradient)" stroke-width="2" 
+        stroke-dasharray="200,400" stroke-linecap="round">
+    <animate attributeName="stroke-dashoffset" from="1200" to="-1200" dur="8s" repeatCount="indefinite"/>
+  </path>
+  
+  <!-- Animated flowing line across bottom -->
+  <path d="M0,270 Q200,290 400,270 Q600,250 800,270 Q1000,290 1200,270" 
+        fill="none" stroke="url(#flowGradient)" stroke-width="2" 
+        stroke-dasharray="200,400" stroke-linecap="round">
+    <animate attributeName="stroke-dashoffset" from="-1200" to="1200" dur="10s" repeatCount="indefinite"/>
+  </path>
+  
+  <!-- Floating particles -->
+  <g fill="#58a6ff">
+    <circle cx="100" cy="150" r="2">
+      <animate attributeName="cy" from="300" to="-20" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" from="0.6" to="0" dur="12s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="250" cy="200" r="3">
+      <animate attributeName="cy" from="300" to="-20" dur="15s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" from="0.4" to="0" dur="15s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="400" cy="100" r="1.5">
+      <animate attributeName="cy" from="300" to="-20" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" from="0.5" to="0" dur="10s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="550" cy="180" r="2.5">
+      <animate attributeName="cy" from="300" to="-20" dur="14s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" from="0.5" to="0" dur="14s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="700" cy="120" r="2">
+      <animate attributeName="cy" from="300" to="-20" dur="11s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" from="0.6" to="0" dur="11s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="850" cy="200" r="1.5">
+      <animate attributeName="cy" from="300" to="-20" dur="13s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" from="0.4" to="0" dur="13s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1000" cy="80" r="3">
+      <animate attributeName="cy" from="300" to="-20" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" from="0.5" to="0" dur="9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1150" cy="160" r="2">
+      <animate attributeName="cy" from="300" to="-20" dur="16s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" from="0.5" to="0" dur="16s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  
+  <!-- Pulsing indicator dots (left side) -->
+  <g fill="#58a6ff">
+    <circle cx="60" cy="150" r="4">
+      <animate attributeName="r" values="3;8;3" dur="2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="60" cy="150" r="8" fill="none" stroke="#58a6ff" stroke-width="1">
+      <animate attributeName="r" values="4;15;4" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.5;0;0.5" dur="3s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  
+  <!-- Pulsing indicator dots (right side) -->
+  <g fill="#a371f7">
+    <circle cx="1140" cy="150" r="4">
+      <animate attributeName="r" values="3;8;3" dur="2.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1140" cy="150" r="8" fill="none" stroke="#a371f7" stroke-width="1">
+      <animate attributeName="r" values="4;15;4" dur="3.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.5;0;0.5" dur="3.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  
+  <!-- Rotating gear/icon elements (decorative) -->
+  <g transform="translate(150, 150)" fill="none" stroke="rgba(88,166,255,0.15)" stroke-width="1.5">
+    <circle r="30">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="20s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="20">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="15s" repeatCount="indefinite"/>
+    </circle>
+    <path d="M0,-30 L0,-40 M0,30 L0,40 M-30,0 L-40,0 M30,0 L40,0 M-21,-21 L-28,-28 M21,21 L28,28 M-21,21 L-28,28 M21,-21 L28,-28">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="25s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  
+  <g transform="translate(1050, 150)" fill="none" stroke="rgba(163,113,247,0.15)" stroke-width="1.5">
+    <circle r="25">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="18s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="15">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  
+  <!-- Connection lines between floating nodes (animated) -->
+  <g stroke="rgba(88,166,255,0.08)" stroke-width="1" fill="none">
+    <path d="M100,150 Q325,100 550,150">
+      <animate attributeName="stroke-dashoffset" from="0" to="-600" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-dasharray" values="0,600;200,400;600,0;0,600" dur="6s" repeatCount="indefinite"/>
+    </path>
+    <path d="M550,150 Q775,200 1000,150">
+      <animate attributeName="stroke-dashoffset" from="0" to="-600" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-dasharray" values="0,600;200,400;600,0;0,600" dur="7s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  
+  <!-- Main Title - FOREGROUND -->
+  <text x="600" y="130" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" 
+        font-size="48" font-weight="800" fill="url(#titleGradient)" 
+        style="filter: drop-shadow(0 4px 8px rgba(88,166,255,0.3));">
+    📊 Awesome Observability Workspace
+  </text>
+  
+  <!-- Subtitle - FOREGROUND -->
+  <text x="600" y="185" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" 
+        font-size="20" font-weight="400" fill="url(#subtitleGradient)">
+    Curated SaaS &amp; Open-Source Observability Platforms • Traces, Metrics, Logs &amp; AI-Assisted Investigation
+  </text>
+  
+  <!-- Badge row - FOREGROUND -->
+  <g transform="translate(600, 230)">
+    <!-- Badge 1 -->
+    <g transform="translate(-280, 0)">
+      <rect x="0" y="0" width="160" height="28" rx="14" fill="rgba(88,166,255,0.15)" stroke="rgba(88,166,255,0.4)" stroke-width="1"/>
+      <text x="80" y="19" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#58a6ff">
+        ✨ SaaS Platforms
+      </text>
+    </g>
+    <!-- Badge 2 -->
+    <g transform="translate(-55, 0)">
+      <rect x="0" y="0" width="140" height="28" rx="14" fill="rgba(163,113,247,0.15)" stroke="rgba(163,113,247,0.4)" stroke-width="1"/>
+      <text x="70" y="19" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#a371f7">
+        🔓 Open Source
+      </text>
+    </g>
+    <!-- Badge 3 -->
+    <g transform="translate(100, 0)">
+      <rect x="0" y="0" width="170" height="28" rx="14" fill="rgba(247,129,102,0.15)" stroke="rgba(247,129,102,0.4)" stroke-width="1"/>
+      <text x="85" y="19" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#f78166">
+        🤖 AI-Assisted
+      </text>
+    </g>
+    <!-- Badge 4 -->
+    <g transform="translate(285, 0)">
+      <rect x="0" y="0" width="180" height="28" rx="14" fill="rgba(63,185,80,0.15)" stroke="rgba(63,185,80,0.4)" stroke-width="1"/>
+      <text x="90" y="19" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#3fb950">
+        📈 OTel Native
+      </text>
+    </g>
+  </g>
+  
+  <!-- Bottom accent line -->
+  <line x1="300" y1="275" x2="900" y2="275" stroke="rgba(88,166,255,0.2)" stroke-width="1"/>
+  
+  <!-- Version/date badge - FOREGROUND -->
+  <text x="1150" y="290" text-anchor="end" font-family="system-ui, sans-serif" font-size="10" fill="rgba(139,148,158,0.5)">
+    Updated Dec 2026 • v2.0
+  </text>
+</svg>

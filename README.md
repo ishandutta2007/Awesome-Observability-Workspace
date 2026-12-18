@@ -1,195 +1,160 @@
-# Awesome-Observability-Workspace
-
-## Top Observability Workspace Ecosystem
-
-
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on Unified Telemetry Workspaces, AI-Assisted Investigation & Self-Hosted Observability Stacks*  
-
-**Last updated: March 2026**
-
-
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Observability Workspaces**. These tools give engineers and AI agents a shared, connected view of telemetry—traces, metrics, logs, and the operational context around them (ownership, on-call, runbooks, past incidents)—so investigations start from context rather than from a blank query bar.
-
-
-
-**Examples** include Dynatrace, Datadog, Grafana Cloud, Honeycomb, New Relic, Kibana, Splunk, Notion, Linear, Backstage, and their open-source equivalents (the category leaders and notable projects).
-
-
-
-**Open-source emphasis**: This category has a **genuine open-source presence at the observability-workspace layer**, though the tools solve different problems. **Grafana Cloud's Knowledge Graph** is evolving into a platform capability that connects services, infrastructure, ownership, on-call, and past incidents—available to both engineers and AI agents . **SigNoz** provides an OpenTelemetry-native APM with traces, metrics, logs, and service maps in one self-hosted interface . **Huly** is a self-hosted team workspace combining project tracking, chat, and docs—an open-source Linear + Slack + Notion alternative . **Backstage** provides a software catalog graph with entities, relations, and ownership tracking . The gap versus SaaS is **managed AI-assisted investigation and cross-signal correlation**—Honeycomb's Canvas and MCP server , New Relic's SRE Agent , and Datadog's Watchdog alerts  are commercial capabilities that open-source tools approximate but do not fully replicate.
-
-
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saas-hosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
-
-
-
-- **[Dynatrace](https://www.dynatrace.com/)**  
-
-  **Full-stack observability workspace** with **Grail data lakehouse**—analyze all data without predefined schemas, indexes, or storage management . **DQL (Dynatrace Query Language)** queries across traces, logs, business events, metrics, and Davis AI insights; **Notebooks** provide collaborative, reusable analysis resources shared across teams . **Logs Insights** in Infrastructure, Kubernetes, Cloud, Security Investigator, and Database apps—log distribution dashboards, search/filter without query language, one-click before/after log context . **Workflows** automate actions on monitoring data . **Best for**: enterprises wanting a unified data lakehouse with collaborative notebooks and AI-driven insights.
-
-
-
-- **[Datadog](https://www.datadoghq.com/)**  
-
-  **Internal Developer Platform (IDP)** with **Overview Pages** tailored per stakeholder—developers see action items, issues, and team service info in one place; SREs and engineering managers see reliability, service health, and Scorecard performance . **Developer Overview Page widgets**: Monitors/Incidents/SLOs from Datadog; GitHub pull requests; team services and Scorecard performance; issues and errors from Incidents and Error Tracking; **Watchdog alerts** . **Personalization filters**: Team, GitHub_Org, GitHub_Username—persisted when returning to "My Workspace" . **Best for**: teams already on Datadog wanting a personalized workspace that surfaces the most relevant signals per role.
-
-
-
-- **[Grafana Cloud](https://grafana.com/)**  
-
-  **Full-stack observability with Knowledge Graph**—a runtime context layer bringing system components, relationships, and health insights into one connected view . **Expanded coverage**: Frontend apps (GA), Synthetic checks (public preview), more Google Cloud/AWS/Azure resources (GA), Microsoft SQL Server databases (private preview) . **Richer context**: integration with Grafana Cloud Service Center brings service catalog, teams on call, and lessons from past incidents into the graph . **Shared context for engineers and AI agents**: built on open standards; Grafana Assistant or bring your own agent through gcx . **Best for**: teams wanting a connected view of their system that serves both human investigators and AI agents.
-
-
-
-- **[Honeycomb](https://www.honeycomb.io/)**  
-
-  **Observability platform built for engineers and AI agents**—rich production context and fast feedback loops for high-cardinality telemetry . **Canvas**: AI-assisted copilot for automated investigations—query in natural language, explore data interactively, collaborate in a shared workspace . **Honeycomb MCP**: access observability data directly from your IDE . **Team Agents**: proactive SRE work beyond incident response . **Unified data model**: logs, metrics, traces stored once with high-value relationships retained; purpose-built columnar store delivers sub-second query times . **OpenTelemetry**: 40+ programming languages supported . **SLOs**: specify what good looks like in business language; every SLO is debuggable . **Predictable costs**: pay by event volume . **Best for**: teams wanting high-cardinality investigation with AI-assisted workflows and a shared Canvas workspace.
-
-
-
-- **[New Relic](https://newrelic.com/)**  
-
-  **Agentic AIOps**—SRE Agent as an always-on teammate that cuts through noise, performs deep diagnostics, and automates the path to resolution . **Intelligent Workloads**: understand context across applications, database, and infrastructure components involved in critical digital journeys . **OpenTelemetry hybrid agents**: start writing new code using open standards while maintaining backward compatibility with existing New Relic dashboards and alerts . **MCP support**: acts as a central hub for agentic ecosystem—integrate any AI agent or tool . **Pipeline Control**: no-code telemetry traffic controller to manage data spend . **Federated Logs**: query logs directly at their source (e.g., Amazon S3) without re-ingestion . **Best for**: enterprises wanting agentic AIOps with OpenTelemetry compatibility and cost-control tooling.
-
-
-
-- **[Kibana (Elastic)](https://www.elastic.co/kibana)**  
-
-  **Visualization and exploration workspace for Elasticsearch**—Discover, Visualize, Dashboard, Timelion, Dev Tools, Management tabs . **Log exploration and search** for operational visibility. **Best for**: Elastic-centric organizations wanting log exploration and dashboards within the Elastic ecosystem.
-
-
-
-- **[Splunk](https://www.splunk.com/)**  
-
-  **Observability Cloud Playground**—pre-populated, fully data-stocked demo environment available immediately after login without setup or instrumentation code . **Infrastructure navigators** (hosts, containers, Kubernetes clusters), **APM service maps** (traces and service dependencies), **curated dashboards** with pre-built visualizations and detectors . **Secure, read-only role**—sandbox for learning, not production data . **Best for**: teams wanting to explore observability capabilities before connecting their own systems.
-
-
-
-- **[Notion](https://www.notion.com/)**  
-
-  **All-in-one workspace**—virtual home for organizing information and collaborating. **Sidebar and editor** architecture; expandable sidebar as navigation system; pages and databases nested infinitely . **Teamspaces** for paid plans; **Shared**, **Private**, and **Favorites** sections . **Best for**: teams wanting a flexible workspace for documentation and collaboration—not an observability platform itself.
-
-
-
-- **[Linear](https://linear.app/)**  
-
-  **Issue tracking and project planning workspace**—workspace is the container for all issues, teams, and concepts for a company . **Teams** are primary organizational units with their own workflow, triage, and planning cadence . **Best for**: software teams wanting streamlined issue tracking with a focused workspace.
-
-
-
-- **[Backstage](https://backstage.io/)**  
-
-  **Software Catalog graph**—entities, kinds, relations, specs, types, and annotations model your software ecosystem . **Use cases**: ownership tracking, inventory, search, lifecycle tracking, dependency mapping, API exposure . **GitOps approach recommended**—catalog-info YAML files managed by humans; catalog as caching mechanism via REST API . **Best for**: platform teams wanting a centralized software catalog with ownership and dependency visibility.
-
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[Grafana (open source)](https://github.com/grafana/grafana)**  
-
-  **Open-source visualization layer** (AGPLv3) for metrics, logs, and traces—connects to Prometheus/Mimir, Loki, Tempo, and dozens of other sources . **Self-hosted stack**: assemble components you need—Prometheus/Mimir for metrics, Loki for logs, Tempo for traces . **OpenTelemetry-native**: standard instrumentation keeps you portable across compatible backends . **Best for**: teams wanting dashboards and control over where observability data runs; you deploy and maintain each component.
-
-
-
-- **[SigNoz](https://github.com/SigNoz/signoz)**  
-
-  **OpenTelemetry-native APM** (MIT) with traces, metrics, logs, service maps, exceptions, dashboards, and alerts in **one integrated app** instead of a stack you assemble . **Standard OTel instrumentation**: portable across compatible backends . **Self-hosted or SigNoz Cloud**: usage-based pricing—$0.30/GB for logs/traces, $0.10 per million metric samples; $49/mo minimum (promo off $199 list) includes $49 usage . **Best for**: developers wanting OTel-native APM they can run on their own infrastructure with one interface.
-
-
-
-- **[Huly](https://github.com/hcengineering/platform)**  
-
-  **Open-source workspace** combining project tracking, team chat, and collaborative documents—often compared to **Linear, Slack, and Notion** . **Self-hosted stack**: CockroachDB, Redpanda (Kafka API), Elasticsearch 7.17, S3-compatible storage; a dozen cooperating services . **Use cases**: issue tracking with projects/sprints/boards, team chat with channels/threads/DMs, shared documents/wikis edited in real time . **License note**: CockroachDB is distributed under the CockroachDB Software License—production use requires a license key from Cockroach Labs (free tiers exist for some organizations) . **Best for**: teams wanting a self-hosted Linear + Slack + Notion alternative with project data inside their own infrastructure.
-
-
-
-- **[Backstage (open source)](https://github.com/backstage/backstage)**  
-
-  **Open-source software catalog framework** (Apache 2.0) with entities, kinds, relations, specs, types, and annotations . **Catalog graph**: nodes are entities, edges are relations—ownership, dependency mapping, API exposure . **Human-governed metadata**: catalog-info YAML files managed by teams; automation only for initial generation . **Best for**: platform teams wanting a centralized, extensible software catalog with ownership and dependency visibility.
-
-
-
-### Additional Strong Open-Source Options
-
-
-
-- **Prometheus** — CNCF-graduated metrics collection and alerting toolkit; pairs with Grafana for dashboards and with SigNoz/Tempo for unified observability.
-
-- **Loki** — Log aggregation from Grafana Labs; label-indexed for cost-efficient retention.
-
-- **Tempo** — Distributed tracing backend from Grafana Labs; stores traces in object storage.
-
-- **Jaeger** — CNCF-graduated distributed tracing platform.
-
-
-
-**Frameworks for building custom systems**: For an **OpenTelemetry-native APM in one integrated app**, **SigNoz** provides traces, metrics, logs, service maps, and alerts . For a **modular self-hosted stack with dashboards and control over data location**, **Grafana** with Prometheus/Mimir, Loki, and Tempo lets you assemble what you need . For a **self-hosted team workspace combining project tracking, chat, and docs**, **Huly** provides a Linear + Slack + Notion alternative . For a **software catalog with ownership and dependency mapping**, **Backstage** provides the catalog graph with human-governed YAML . **No open-source project matches Grafana Cloud's Knowledge Graph** with service catalog, on-call, and past incident context available to both engineers and AI agents , or **Honeycomb's Canvas** AI-assisted investigation workspace .
-
-
-
-## How to Contribute
-
-
-
-1. Fork the repo.
-
-2. Add/edit entries in `README.md` (follow existing format).
-
-3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-
-4. Submit PR with a short explanation.
-
-
-
-Star the repo if you find it useful!
-
-
-
-## Disclaimer
-
-
-
-- This is a **community-curated** list — not exhaustive and not an endorsement.
-
-- **Observability workspaces vs. team workspaces are distinct**: Dynatrace, Datadog, Grafana Cloud, Honeycomb, New Relic, Kibana, and Splunk are **observability workspaces**—they surface telemetry, health, and investigation context . Notion, Linear, and Backstage are **team/catalog workspaces**—they organize documentation, issues, and software ownership . Huly combines project tracking, chat, and docs—a team workspace, not an observability platform . These solve different problems and are often used side by side.
-
-- **Grafana Cloud's Knowledge Graph is evolving**: The runtime context layer connecting services, ownership, on-call, and past incidents is being expanded—Frontend apps GA, Synthetic checks public preview, SQL Server private preview . Verify feature availability against your stack.
-
-- **Honeycomb's Canvas and MCP server are commercial capabilities**: AI-assisted investigation and IDE access to observability data are part of Honeycomb's platform—not available in open-source alternatives .
-
-- **Huly requires CockroachDB license key for production**: The CockroachDB release used by huly-selfhost is distributed under the CockroachDB Software License; production use requires a license key from Cockroach Labs (free tiers exist for qualifying organizations) . Telemetry cannot be disabled without one .
-
-- **Backstage is a catalog, not a real-time observability tool**: It excels at high-level overview of components and ownership, but "may not be the ideal solution for tracking dynamic relationships between components and services in real-time" . Use annotations and custom plugins for real-time views .
-
-
+# 📊 Awesome Observability Workspace
+
+![Awesome Observability Workspace Banner](assets/banner.svg)
+
+<!-- Badges -->
+<p align="center">
+  <!-- Left side badges -->
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome">
+    <img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/>
+  </a>
+  <a href="https://discord.gg/jc4xtF58V">
+    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+  </a>
+  <a href="https://github.com/ishandutta2007/Awesome-Observability-Workspace/blob/main/LICENSE">
+    <img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" alt="License: MIT"/>
+  </a>
+  <a href="https://github.com/ishandutta2007/Awesome-Observability-Workspace/stargazers">
+    <img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Observability-Workspace?style=flat-square&logo=github&color=gold" alt="GitHub Stars"/>
+  </a>
+  <a href="https://github.com/ishandutta2007/Awesome-Observability-Workspace/network/members">
+    <img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Observability-Workspace?style=flat-square&logo=github&color=blue" alt="GitHub Forks"/>
+  </a>
+  <a href="https://github.com/ishandutta2007/Awesome-Observability-Workspace/issues">
+    <img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Observability-Workspace?style=flat-square&logo=github&color=red" alt="GitHub Issues"/>
+  </a>
+  <a href="https://github.com/ishandutta2007/Awesome-Observability-Workspace/pulls">
+    <img src="https://img.shields.io/github/issues-pr/ishandutta2007/Awesome-Observability-Workspace?style=flat-square&logo=github&color=purple" alt="Pull Requests"/>
+  </a>
+  <a href="https://github.com/ishandutta2007/Awesome-Observability-Workspace/commits/main">
+    <img src="https://img.shields.io/github/last-commit/ishandutta2007/Awesome-Observability-Workspace?style=flat-square&logo=github&color=orange" alt="Last Commit"/>
+  </a>
+  <a href="https://github.com/ishandutta2007/Awesome-Observability-Workspace/graphs/contributors">
+    <img src="https://img.shields.io/github/contributors/ishandutta2007/Awesome-Observability-Workspace?style=flat-square&logo=github&color=teal" alt="Contributors"/>
+  </a>
+  
+  <!-- Right side badge -->
+  <a href="https://github.com/ishandutta2007">
+    <img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow&style=flat-square&logo=github&color=white" />
+  </a>
+</p>
 
 ---
 
+## 🏢 Sector Overview & Market Dynamics
 
+The **observability platform market** is estimated at **$3.5–4.5B ARR (2024)** growing ~20% YoY, driven by cloud-native adoption, OpenTelemetry standardization, and AI-assisted investigation demand. The sector is **moderately concentrated**—the top 4 vendors (Datadog, Dynatrace, Splunk/Cisco, New Relic) capture ~60% of enterprise spend—yet a vibrant **open-source tier** (Grafana, SigNoz, Prometheus) and **specialist challengers** (Honeycomb, Grafana Cloud) prevent winner-take-all dynamics. Buyers increasingly evaluate on **data-model openness (OTel), AI copilot maturity, and total cost of ownership** rather than feature checklists alone.
 
-**Made for platform engineers, SREs, and developers evaluating observability workspace and team workspace infrastructure.**  
+---
 
-Let's be honest about the gap between open-source observability stacks and commercial AI-assisted investigation workspaces.
+## 📊 SaaS / Hosted Platforms Comparison
+
+*Sorted by company valuation/market cap (descending). Pricing reflects published starting tiers as of Dec 2026.*
+
+| Platform | 🏷️ Category | 💰 Starting Price (USD) | 🆓 Free Tier / Trial Limits | 🏢 Company Size (Valuation/Revenue) | 🔗 Link |
+|----------|-------------|------------------------|----------------------------|-------------------------------------|---------|
+| **Datadog** | Full-stack Observability + IDP | **$15/host/mo** (Infrastructure)<br/>$31/host/mo (APM)<br/>$0.10/GB/mo (Logs) | **14-day full-feature trial**<br/>No permanent free tier | **~$40B market cap**<br/>~$2.1B ARR (2023) | [datadoghq.com](https://www.datadoghq.com/) |
+| **Splunk Observability Cloud** | Logs, Metrics, Traces, RUM | **$75/GB/day** ingest (Cloud)<br/>Enterprise: custom | **14-day trial**<br/>Splunk Free: 500 MB/day forever (local only) | **~$25B** (acquired by Cisco)<br/>~$4B revenue | [splunk.com](https://www.splunk.com/) |
+| **Dynatrace** | Full-stack + AI (Davis) + Grail | **~$0.08/hr/host** (~$69/mo/host)<br/>DQL queries included | **14-day trial**<br/>No permanent free tier | **~$15B market cap**<br/>~$1.3B ARR (2023) | [dynatrace.com](https://www.dynatrace.com/) |
+| **Notion** | Team Workspace / Docs / Wiki | **$10/user/mo** (Plus)<br/>$15/user/mo (Business) | **Free forever**: Unlimited pages/blocks for individuals, 10 guests, 7-day history | **~$10B valuation** (2023) | [notion.com](https://www.notion.com/) |
+| **Elastic Cloud (Kibana)** | Search, Logs, APM, SIEM | **$95/mo** (Standard, 1 zone)<br/>$175/mo (Enterprise) | **14-day trial**<br/>Self-hosted OSS: free forever | **~$8B market cap**<br/>~$1.2B ARR | [elastic.co](https://www.elastic.co/) |
+| **New Relic** | Full-stack + Agentic AIOps | **$49/user/mo** (Pro)<br/>$0.25/GB ingest (usage) | **Free forever**: 100 GB/mo ingest, 1 full-platform user, unlimited queries | **~$7B market cap**<br/>~$970M ARR (2023) | [newrelic.com](https://newrelic.com/) |
+| **Grafana Cloud** | Metrics, Logs, Traces + Knowledge Graph | **$49/mo** (Pro)<br/>$299/mo (Advanced) | **Free forever**: 3 users, 10k series, 50 GB logs, 50 GB traces, 500k metrics | **~$6B valuation** (Grafana Labs, 2024) | [grafana.com](https://grafana.com/) |
+| **Honeycomb** | High-cardinality + AI Canvas + MCP | **$3.75/million events** (Classic)<br/>Enterprise: custom | **Free forever**: 20M events/mo, 1 user, 60-day retention | **~$1.2B valuation** (2023) | [honeycomb.io](https://www.honeycomb.io/) |
+| **Linear** | Issue Tracking + Project Planning | **$8/user/mo** (Standard)<br/>$14/user/mo (Plus) | **Free forever**: 250 issues, 100 MB storage, 10 members, 1 team | **~$400M valuation** (2023) | [linear.app](https://linear.app/) |
+| **Backstage (Spotify)** | Software Catalog (OSS framework) | **N/A** (Self-hosted OSS) | **Free forever** (Apache 2.0) | Internal tool (Spotify ~$50B) | [backstage.io](https://backstage.io/) |
+
+> **💡 Legend**: Prices are **starting/list prices** for the lowest generally available tier. Enterprise contracts often include volume discounts. "Free forever" = permanent free tier; "Trial" = time-limited full access.
+
+---
+
+## 🔓 Open-Source GitHub Projects
+
+*Sorted by GitHub stars (descending). Star badges link to each repo's stargazers page.*
+
+| Project | ⭐ Stars | 📄 License | 💡 Description | 🔗 Link |
+|---------|---------|------------|----------------|---------|
+| **Grafana** | <a href="https://github.com/grafana/grafana/stargazers"><img src="https://img.shields.io/github/stars/grafana/grafana?style=social&color=white" alt="Grafana stars"/></a> | AGPLv3 | Open-source visualization layer for metrics, logs, traces—connects to Prometheus/Mimir, Loki, Tempo, and 100+ sources. Self-hosted stack assembly. | [github.com/grafana/grafana](https://github.com/grafana/grafana) |
+| **Prometheus** | <a href="https://github.com/prometheus/prometheus/stargazers"><img src="https://img.shields.io/github/stars/prometheus/prometheus?style=social&color=white" alt="Prometheus stars"/></a> | Apache 2.0 | CNCF-graduated metrics collection & alerting toolkit; pairs with Grafana for dashboards and SigNoz/Tempo for unified observability. | [github.com/prometheus/prometheus](https://github.com/prometheus/prometheus) |
+| **Backstage** | <a href="https://github.com/backstage/backstage/stargazers"><img src="https://img.shields.io/github/stars/backstage/backstage?style=social&color=white" alt="Backstage stars"/></a> | Apache 2.0 | Software catalog framework with entities, relations, specs—ownership tracking, dependency mapping, API exposure. GitOps metadata via catalog-info YAML. | [github.com/backstage/backstage](https://github.com/backstage/backstage) |
+| **SigNoz** | <a href="https://github.com/SigNoz/signoz/stargazers"><img src="https://img.shields.io/github/stars/SigNoz/signoz?style=social&color=white" alt="SigNoz stars"/></a> | MIT | **OpenTelemetry-native APM** in one integrated app: traces, metrics, logs, service maps, exceptions, dashboards, alerts. Standard OTel instrumentation. | [github.com/SigNoz/signoz](https://github.com/SigNoz/signoz) |
+| **Loki** | <a href="https://github.com/grafana/loki/stargazers"><img src="https://img.shields.io/github/stars/grafana/loki?style=social&color=white" alt="Loki stars"/></a> | AGPLv3 | Log aggregation from Grafana Labs; label-indexed for cost-efficient retention. Pairs with Prometheus + Grafana. | [github.com/grafana/loki](https://github.com/grafana/loki) |
+| **Huly** | <a href="https://github.com/hcengineering/platform/stargazers"><img src="https://img.shields.io/github/stars/hcengineering/platform?style=social&color=white" alt="Huly stars"/></a> | Apache 2.0* | Self-hosted team workspace: project tracking + chat + docs (Linear + Slack + Notion alt). Stack: CockroachDB, Redpanda, Elasticsearch, S3. | [github.com/hcengineering/platform](https://github.com/hcengineering/platform) |
+| **Jaeger** | <a href="https://github.com/jaegertracing/jaeger/stargazers"><img src="https://img.shields.io/github/stars/jaegertracing/jaeger?style=social&color=white" alt="Jaeger stars"/></a> | Apache 2.0 | CNCF-graduated distributed tracing platform; collector, query, UI. Integrates with OpenTelemetry, Prometheus, Grafana. | [github.com/jaegertracing/jaeger](https://github.com/jaegertracing/jaeger) |
+| **OpenTelemetry Collector** | <a href="https://github.com/open-telemetry/opentelemetry-collector/stargazers"><img src="https://img.shields.io/github/stars/open-telemetry/opentelemetry-collector?style=social&color=white" alt="OTel Collector stars"/></a> | Apache 2.0 | Vendor-agnostic telemetry collection pipeline: receivers, processors, exporters. Core of any OTel-native observability stack. | [github.com/open-telemetry/opentelemetry-collector](https://github.com/open-telemetry/opentelemetry-collector) |
+| **Tempo** | <a href="https://github.com/grafana/tempo/stargazers"><img src="https://img.shields.io/github/stars/grafana/tempo?style=social&color=white" alt="Tempo stars"/></a> | AGPLv3 | Distributed tracing backend from Grafana Labs; stores traces in object storage (S3/GCS/Azure). Integrates with Grafana, Loki, Prometheus. | [github.com/grafana/tempo](https://github.com/grafana/tempo) |
+
+> **⚠️ License note**: Huly uses CockroachDB (BSL/CLSL)—production self-hosting requires a Cockroach Labs license key (free tiers exist for qualifying orgs).
+
+### 🧩 Additional Strong Open-Source Options
+
+| Project | ⭐ Stars | License | Role |
+|---------|---------|---------|------|
+| **Thanos** | <a href="https://github.com/thanos-io/thanos/stargazers"><img src="https://img.shields.io/github/stars/thanos-io/thanos?style=social&color=white" alt="Thanos stars"/></a> | Apache 2.0 | Global Prometheus query, long-term storage, HA |
+| **Cortex** | <a href="https://github.com/cortexproject/cortex/stargazers"><img src="https://img.shields.io/github/stars/cortexproject/cortex?style=social&color=white" alt="Cortex stars"/></a> | Apache 2.0 | Horizontally scalable, multi-tenant Prometheus |
+| **Mimir** | <a href="https://github.com/grafana/mimir/stargazers"><img src="https://img.shields.io/github/stars/grafana/mimir?style=social&color=white" alt="Mimir stars"/></a> | AGPLv3 | Grafana's scalable, multi-tenant TSDB (Prometheus-compatible) |
+| **OpenSearch** | <a href="https://github.com/opensearch-project/OpenSearch/stargazers"><img src="https://img.shields.io/github/stars/opensearch-project/OpenSearch?style=social&color=white" alt="OpenSearch stars"/></a> | Apache 2.0 | Elasticsearch fork: search, observability, security |
+| **Quickwit** | <a href="https://github.com/quickwit-oss/quickwit/stargazers"><img src="https://img.shields.io/github/stars/quickwit-oss/quickwit?style=social&color=white" alt="Quickwit stars"/></a> | GPLv3 | Cloud-native search engine for logs & traces (object storage) |
+| **Odigos** | <a href="https://github.com/odigos-io/odigos/stargazers"><img src="https://img.shields.io/github/stars/odigos-io/odigos?style=social&color=white" alt="Odigos stars"/></a> | Apache 2.0 | Auto-instrumentation for OTel (eBPF + Java agents) |
+| **Grafana Pyroscope** | <a href="https://github.com/grafana/pyroscope/stargazers"><img src="https://img.shields.io/github/stars/grafana/pyroscope?style=social&color=white" alt="Pyroscope stars"/></a> | AGPLv3 | Continuous profiling (CPU, memory, goroutines) |
+| **Parca** | <a href="https://github.com/parca-dev/parca/stargazers"><img src="https://img.shields.io/github/stars/parca-dev/parca?style=social&color=white" alt="Parca stars"/></a> | Apache 2.0 | Continuous profiling, eBPF-based, OTel-native |
+| **Phlare** | <a href="https://github.com/grafana/phlare/stargazers"><img src="https://img.shields.io/github/stars/grafana/phlare?style=social&color=white" alt="Phlare stars"/></a> | AGPLv3 | Scalable profile storage & query (FrostDB) |
+
+---
+
+## 🛠️ How to Contribute
+
+1. **Fork** the repo.
+2. **Add/edit entries** in `README.md` (follow existing table format).
+3. **Include**: name, link, 1–2 sentence description, category (SaaS / OSS), pricing/free-tier (SaaS), stars (OSS).
+4. **Submit PR** with a short explanation.
+
+⭐ **Star the repo** if you find it useful!
+
+---
+
+## 📝 Disclaimer
+
+- This is a **community-curated** list — not exhaustive and not an endorsement.
+- **Observability workspaces vs. team workspaces are distinct**:
+  - **Observability workspaces**: Datadog, Dynatrace, Grafana Cloud, Honeycomb, New Relic, Splunk, Elastic/Kibana — surface telemetry, health, investigation context.
+  - **Team/catalog workspaces**: Notion, Linear, Backstage — organize docs, issues, software ownership.
+  - **Huly** combines project tracking, chat, docs — a team workspace, not an observability platform.
+  - These solve different problems and are often used side by side.
+- **Grafana Cloud's Knowledge Graph is evolving**: Runtime context layer connecting services, ownership, on-call, and past incidents is expanding—Frontend apps GA, Synthetic checks public preview, SQL Server private preview. Verify feature availability against your stack.
+- **Honeycomb's Canvas and MCP server are commercial capabilities**: AI-assisted investigation and IDE access to observability data are part of Honeycomb's platform—not available in open-source alternatives.
+- **Huly requires CockroachDB license key for production**: The CockroachDB release used by huly-selfhost is distributed under the CockroachDB Software License; production use requires a license key from Cockroach Labs (free tiers exist for qualifying organizations). Telemetry cannot be disabled without one.
+- **Backstage is a catalog, not a real-time observability tool**: It excels at high-level overview of components and ownership, but "may not be the ideal solution for tracking dynamic relationships between components and services in real-time." Use annotations and custom plugins for real-time views.
+
+---
+
+## 🌟 Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Observability-Workspace&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Observability-Workspace&type=date&legend=top-left)
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Observability-Workspace&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Observability-Workspace&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+If you find this curated list valuable, please consider:
+
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing improvements
+- 📢 **Sharing** with your team and network
+- ☕ **Buying a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
+
+> **Thank you!** Your support keeps this list fresh, accurate, and useful for platform engineers, SREs, and developers evaluating observability workspace infrastructure. 🙏
+
+---
+
+## 📄 License
+
+MIT License — see [LICENSE](LICENSE) for details.
+
+---
+
+**Made for platform engineers, SREs, and developers evaluating observability workspace and team workspace infrastructure.**
+
+*Let's be honest about the gap between open-source observability stacks and commercial AI-assisted investigation workspaces.*
